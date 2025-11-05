@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.table-wrapper {
+    width: 90%;
+    max-width: 900px;
+    overflow-x: auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+caption {
+    caption-side: top;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 1rem;
+    color: #222;
+    background-color: #e3f2fd;
+    border-bottom: 2px solid #90caf9;
+}
+
+thead {
+    background-color: #1976d2;
+    color: white;
+}
+
+th {
+    padding: 0.75rem 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #fafafa;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0f4f7;
+}
+
+tbody tr:hover {
+    background-color: #bbdefb;
+    transition: background-color 0.3s ease;
+}
+
+.stock-status {
+    padding: 0.3em 0.6em;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.in-stock {
+    background-color: #c8e6c9;
+    color: #256029;
+}
+
+.low-stock {
+    background-color: #fff9c4;
+    color: #8a6d00;
+}
+
+.out-of-stock {
+    background-color: #ffcdd2;
+    color: #b71c1c;
+}
+
+td:nth-child(3) {
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    th, td {
+        padding: 0.5rem;
+        font-size: 0.9em;
+    }
+
+    caption {
+        font-size: 1.2em;
+    }
+}
